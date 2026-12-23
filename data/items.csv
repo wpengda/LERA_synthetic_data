@@ -1,0 +1,23 @@
+id,set,facet,text,reverse,designed_problem
+N1,new,,I double-check my work before I submit it.,0,
+N2,new,,I complete tasks on time without being reminded.,0,
+N3,new,,I keep accurate records of customer requests.,0,
+N4,new,,I follow procedures even when they take extra time.,0,
+N5,new,,I plan my tasks at the start of each workday.,0,
+N6,new,,I put off tasks that I find boring.,1,
+N7,new,,I forget to follow up on things I promised to do.,1,
+N8,new,,I want to do a good job at work.,0,too easy to agree with
+N9,new,,I enjoy being the center of attention at work.,0,reflects a different trait
+N10,new,,I meet my deadlines and get along well with my coworkers.,0,asks about two things at once
+Item3,benchmark,Organization,I am someone who tends to be disorganized.,1,
+Item8,benchmark,Productiveness,I am someone who tends to be lazy.,1,
+Item13,benchmark,Responsibility,"I am someone who is dependable, steady.",0,
+Item18,benchmark,Organization,"I am someone who is systematic, likes to keep things in order.",0,
+Item23,benchmark,Productiveness,I am someone who has difficulty getting started on tasks.,1,
+Item28,benchmark,Responsibility,I am someone who can be somewhat careless.,1,
+Item33,benchmark,Organization,I am someone who keeps things neat and tidy.,0,
+Item38,benchmark,Productiveness,"I am someone who is efficient, gets things done.",0,
+Item43,benchmark,Responsibility,"I am someone who is reliable, can always be counted on.",0,
+Item48,benchmark,Organization,"I am someone who leaves a mess, doesn't clean up.",1,
+Item53,benchmark,Productiveness,"I am someone who is persistent, works until the task is finished.",0,
+Item58,benchmark,Responsibility,I am someone who sometimes behaves irresponsibly.,1,

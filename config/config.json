@@ -1,0 +1,18 @@
+{
+  "seed": 2026,
+  "narrative_file": "data/BFI_2_life_narrative.json",
+  "metadata_file": "data/BFI_2_life_narative_metadata.json",
+  "n_people": 300,
+  "models": [
+    {"label": "model_1", "model_id": "gemini-4-neon", "temperature": null, "reasoning_effort": null}
+  ],
+  "instructions": ["A", "B"],
+  "option_orders": ["ascending", "descending"],
+  "main_dataset": {"model": "model_1", "instructions": "A", "option_order": "ascending"},
+  "min_people": 200,
+  "flag_rules": {
+    "max_share_same_endpoint": 0.50,
+    "min_item_total_r": 0.30,
+    "min_cfa_loading": 0.50
+  }
+}
